@@ -1,7 +1,7 @@
 +++
 title = "Marketing digital"
 type = "chapter"
-weight = 1
+weight = 5
 +++
 
 Le marketing numérique regroupe les stratégies et les actions utilisées sur les canaux numériques pour faire connaître une organisation, attirer des clients, promouvoir ses produits ou services et fidéliser sa clientèle.

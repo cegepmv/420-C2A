@@ -1,7 +1,7 @@
 +++
 title = "Projet Web"
 type = "chapter"
-weight = 5
+weight = 6
 +++
 
 Réaliser un site Web en équipe demande plus que des compétences techniques : il faut découper le travail, répartir les responsabilités, respecter des échéances et savoir en tout temps où en est le projet. Dans ce chapitre, nous utiliserons **GitHub Projects** pour organiser le travail, puis nous suivrons les étapes de réalisation d'un projet Web, de la planification jusqu'à la présentation finale.
