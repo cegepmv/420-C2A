@@ -28,8 +28,6 @@ weight = 3
 
 Pour un site HTML simple, assurez-vous que la page d'accueil s'appelle bien `index.html` (en minuscules) et qu'elle se trouve à la racine du dossier que GitHub Pages publiera.
 
-> **Pour un site Hugo** : GitHub Pages doit publier le site généré par Hugo, et non les fichiers sources Markdown. Configurez une action GitHub pour construire le site et publier le dossier généré (généralement `public/`). La configuration « Deploy from a branch » décrite ci-dessous convient plutôt à un site HTML déjà prêt à publier.
-
 ### 2. Activer GitHub Pages sur votre dépôt
 
 1. Ouvrez votre dépôt sur GitHub dans votre navigateur.
