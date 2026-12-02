@@ -28,3 +28,4 @@ GitHub est une plateforme qui permet de :
 
 1. **Organiser le travail avec GitHub Projects** : créer des tâches (*Issues*), les catégoriser avec des étiquettes (*Labels*), les regrouper en jalons et suivre leur progression dans un tableau Kanban.
 2. **Les étapes d'un projet Web** : organiser le projet, définir la charte graphique, rédiger les contenus, préparer les visuels, réaliser le site, le documenter, puis le valider et le présenter.
+3. **Connecter VS Code à GitHub et publier un site** : cloner un dépôt, synchroniser ses changements avec GitHub et publier un site avec GitHub Pages.
